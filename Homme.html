@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BERSKA - Homme</title>
+    <link rel="stylesheet" href="homme.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to men's service</h1>
+      <button id="btn-panier" onclick="ouvrirPanou()">
+        🛒 Panier (<span id="nb-articles">0</span>)
+      </button>
+    </header>
+    <main>
+      <nav>
+        <ul>
+          <li><a href="sheos.html" target="a">shoes</a></li>
+          <li><a href="jackets.html" target="a">jackets</a></li>
+          <li><a href="pants.html" target="a">pants</a></li>
+          <li><a href="vetements.html">accueil</a></li>
+        </ul>
+      </nav>
+      <section>
+        <iframe src="sheos.html" frameborder="0" id="iframe" name="a"></iframe>
+      </section>
+    </main>
+
+    <!-- PANOU PANIER + FORMULAIRE CLIENT -->
+    <div id="panou-modal">
+      <div class="panou-box">
+        <h2>🛒 Votre Panier</h2>
+        <div id="liste-panier"></div>
+        <h3>Total : <span id="total-panier">0.00</span> €</h3>
+        <button
+          type="button"
+          onclick="afficherFormulaire()"
+          id="btn-passer-cmd"
+          class="btn-ajout"
+        >
+          Commander
+        </button>
+        <button type="button" onclick="fermerPanou()">Fermer</button>
+        <h3>Total : <span id="total-panier">0.00</span> €</h3>
+        <button
+          type="button"
+          onclick="afficherFormulaire()"
+          id="btn-passer-cmd"
+          class="btn-ajout"
+        >
+          Commander
+        </button>
+        <button
+          type="button"
+          onclick="viderPanier()"
+          id="btn-vider-panier"
+          style="
+            background: red;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+          "
+        >
+          Vider le panier
+        </button>
+        <button type="button" onclick="fermerPanou()">Fermer</button>
+
+        <form
+          id="form-client"
+          action="commander.php"
+          method="POST"
+          onsubmit="return validerCommande()"
+          style="display: none; margin-top: 15px"
+        >
+          <hr />
+          <h3>Coordonnées du client</h3>
+          <label>Nom :</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" />
+
+          <label>Prénom :</label>
+          <input
+            type="text"
+            id="prenom"
+            name="prenom"
+            placeholder="Votre prénom"
+          />
+
+          <label>Téléphone :</label>
+          <input type="text" id="tel" name="tel" placeholder="Ex: 26111111" />
+
+          <label>Adresse :</label>
+          <input
+            type="text"
+            id="adresse"
+            name="adresse"
+            placeholder="Votre adresse complète"
+          />
+
+          <input type="hidden" id="articles_json" name="articles_json" />
+
+          <button type="submit" class="btn-ajout" style="background: green">
+            Confirmer l'achat
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

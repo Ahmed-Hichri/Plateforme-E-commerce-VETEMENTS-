@@ -1,0 +1,42 @@
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-around;
+}
+a {
+    display: block;
+    width: 450px;
+    height: 450px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 20px;
+    padding-top: 20px;
+    text-decoration: none;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    background-size: cover;
+    background-position: center;
+}
+#h {
+    background-image: url("image/homme.png");
+}
+.f {
+    background-image: url("image/femme.png");
+}
+#h:hover, .f:hover {
+    box-shadow: 0 0 15px black, 0 0 15px black;
+    font-size: xx-large;
+    transition: 0.5s;
+}
+footer {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-top: 20px;
+}

@@ -1,0 +1,150 @@
+body, html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+img {
+    height: 200px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+tr {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    display: inline-block;
+}
+header {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    background-color: rgb(63, 180, 230);
+    border: 3px solid black;
+    border-radius: 15px;
+    margin: 10px;
+}
+.header-femme {
+    background-color: rgb(235, 130, 175);
+}
+#btn-panier {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+#btn-panier:hover {
+    background-color: black;
+    color: white;
+}
+main {
+    height: 520px;
+    width: 100%;
+    display: flex;
+    border-radius: 15px;
+}
+nav {
+    height: 100%;
+    width: 15%;
+    border-radius: 15px;
+    background-color: rgb(195, 206, 206);
+    margin-left: 10px;
+}
+nav ul {
+    padding: 0;
+}
+nav ul li {
+    display: block;
+    margin: 30px 15px;
+    text-align: center;
+    list-style: none;
+    padding: 8px;
+    background-color: white;
+    border-radius: 15px;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(21, 113, 194);
+    font-size: larger;
+    font-weight: bold;
+}
+nav a:hover {
+    color: rgb(151, 13, 13);
+}
+nav ul li:hover {
+    box-shadow: 0 0 15px rgb(33, 171, 221);
+    transition: 0.5s;
+}
+section {
+    width: 83%;
+    height: 100%;
+    border-radius: 15px;
+    background-color: aliceblue;
+    margin-left: 10px;
+}
+#iframe {
+    background-color: rgb(206, 218, 218);
+    border-radius: 15px;
+    margin: 10px;
+    height: 95%;
+    width: 98%;
+}
+td {
+    padding: 15px 25px;
+    vertical-align: top;
+}
+td img:hover {
+    box-shadow: 0 0 15px black;
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+.btn-ajout {
+    background-color: rgb(21, 113, 194);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-ajout:hover {
+    background-color: green;
+}
+
+/* Panou (Panier) + Formulaire Client */
+#panou-modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+.panou-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 450px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 0 20px black;
+}
+.panou-box input {
+    width: 95%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border-radius: 6px;
+    border: 1px solid #888;
+}
+.ligne-panier {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 0;
+}
